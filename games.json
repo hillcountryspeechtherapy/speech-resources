@@ -1,0 +1,28 @@
+[
+  {
+    "id": "teddy",
+    "title": "Teddy’s Hide-and-Seek",
+    "description": "Find Teddy and tell us where he is!",
+    "ages": "3–6",
+    "categories": [
+      "receptive-language",
+      "expressive-language"
+    ],
+    "path": "games/receptive-language/spatial-concepts.html",
+    "art": "teddy",
+    "color": "#ffedaa"
+  },
+  {
+    "id": "action",
+    "title": "Action Detective",
+    "description": "Find the clues and tell what people are doing!",
+    "ages": "3–8",
+    "categories": [
+      "expressive-language",
+      "receptive-language"
+    ],
+    "path": "games/expressive-language/what-doing.html",
+    "art": "detective",
+    "color": "#e2f5d8"
+  }
+]
