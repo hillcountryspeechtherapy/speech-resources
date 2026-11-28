@@ -66,4 +66,14 @@
     "art": "farm",
     "color": "#d4f4ed"
   }
+{
+  "id": "rooftop-rescue-english",
+  "title": "Super Speech Heroes: Rooftop Rescue",
+  "description": "Climb a skyscraper and rescue a puppy while practicing final consonants!",
+  "ages": "3–8",
+  "categories": ["phonology", "articulation"],
+  "path": "games/phonology/fcd-english.html",
+  "art": "superhero",
+  "color": "#dce8ff"
+}
 ]
