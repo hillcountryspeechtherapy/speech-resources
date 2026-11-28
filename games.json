@@ -5,10 +5,7 @@
     "title": "Teddy’s Hide-and-Seek",
     "description": "Find Teddy and tell us where he is!",
     "ages": "3–6",
-    "categories": [
-      "receptive-language",
-      "expressive-language"
-    ],
+    "categories": ["receptive-language", "expressive-language"],
     "path": "games/receptive-language/spatial-concepts.html",
     "art": "teddy",
     "color": "#ffedaa"
@@ -18,10 +15,7 @@
     "title": "Action Detective 2.0",
     "description": "Explore 46 actions in English and Spanish!",
     "ages": "3–8",
-    "categories": [
-      "expressive-language",
-      "receptive-language"
-    ],
+    "categories": ["expressive-language", "receptive-language"],
     "path": "games/expressive-language/what-doing.html",
     "art": "detective",
     "color": "#e2f5d8"
@@ -31,10 +25,7 @@
     "title": "Concept Kingdom",
     "description": "Explore a magical kingdom while learning basic language concepts!",
     "ages": "3–8",
-    "categories": [
-      "receptive-language",
-      "expressive-language"
-    ],
+    "categories": ["receptive-language", "expressive-language"],
     "path": "games/receptive-language/basic-concepts.html",
     "art": "castle",
     "color": "#e9ddff"
@@ -42,12 +33,9 @@
   {
     "id": "super-speech-heroes",
     "title": "Super Speech Heroes",
-    "description": "Become a speech superhero and rescue missing final sounds!",
+    "description": "Practice phonological processes in English and Spanish!",
     "ages": "3–8",
-    "categories": [
-      "phonology",
-      "articulation"
-    ],
+    "categories": ["phonology", "articulation"],
     "path": "games/phonology/final-consonant-deletion.html",
     "art": "superhero",
     "color": "#ffdce5"
@@ -57,23 +45,19 @@
     "title": "Core Word Farm",
     "description": "Explore the farm while practicing functional communication and AAC core words!",
     "ages": "All ages",
-    "categories": [
-      "aac",
-      "receptive-language",
-      "expressive-language"
-    ],
+    "categories": ["aac", "receptive-language", "expressive-language"],
     "path": "games/aac/core-word-farm.html",
     "art": "farm",
     "color": "#d4f4ed"
+  },
+  {
+    "id": "rooftop-rescue-english",
+    "title": "Super Speech Heroes: Rooftop Rescue",
+    "description": "Climb a skyscraper and rescue a puppy while practicing final consonant deletion!",
+    "ages": "3–8",
+    "categories": ["phonology", "articulation"],
+    "path": "games/phonology/fcd-english.html",
+    "art": "superhero",
+    "color": "#dce8ff"
   }
-{
-  "id": "rooftop-rescue-english",
-  "title": "Super Speech Heroes: Rooftop Rescue",
-  "description": "Climb a skyscraper and rescue a puppy while practicing final consonants!",
-  "ages": "3–8",
-  "categories": ["phonology", "articulation"],
-  "path": "games/phonology/fcd-english.html",
-  "art": "superhero",
-  "color": "#dce8ff"
-}
 ]
